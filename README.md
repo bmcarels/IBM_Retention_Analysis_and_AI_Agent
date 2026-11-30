@@ -1,10 +1,10 @@
 # IBM Retention Analysis & AI Agent Overview
 
-### Summary:
+## Summary:
 
 This project seeks to determine which groups of employees are most likely to leave in IBM’s fictional HR dataset and how an AI Development Plan Assistant (AI Agent) could reduce attrition. This project has three parts: A Python and SQL analysis, three Power BI dashboards, and an AI Agent.
 
-### Key Findings:
+## Key Findings:
 
 #### Analysis:
 The categories with the highest attrition rates are: 
