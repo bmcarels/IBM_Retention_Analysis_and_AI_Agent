@@ -29,3 +29,5 @@ Access this part of the project [here](Analysis_and_Dashboard/DASHBOARD.md)
 The AI agent is tested on fourteen randomly selected profiles from the IBM dataset with every output reviewed by the same scorer.
 
 From version one to version three we achieved a 6.16% (4.71/5 to 5/5) increase in relevance, 12.87% (4.43/5 to 5/5) increase in accuracy, and a 27.23% (3.93/5 to 5/5) increase in actionability for all AI outputs. Testing on three random profiles showed age-based differences in all 3 profiles, so the final tool leaves out demographic data and requires a person to review each plan.
+
+Access this part of the project [here](AI_Agent/README.md)
